@@ -1,0 +1,15 @@
+//
+// Created by Aleksei on 23.11.2025.
+//
+
+#ifndef KARAKPLAYERFIGHTENEMYIMPLIMENTACE_COORDS_H
+#define KARAKPLAYERFIGHTENEMYIMPLIMENTACE_COORDS_H
+
+
+struct Coords {
+    int x;
+    int y;
+};
+
+
+#endif //KARAKPLAYERFIGHTENEMYIMPLIMENTACE_COORDS_H

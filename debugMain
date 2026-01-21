@@ -1,0 +1,25 @@
+#include <iostream>
+#include "MapImplementation/Map.h"
+int main() {
+    Map* mapa = new Map(10,10);
+    std::string a;
+    //mapa->getCardAtPosition(mapa->getPlayer()->getCurrentPosArray())->checkValidEntrance("west");
+
+    while (cardType::winstate != 1 && a != "q") {
+        if (a == "m") {
+            mapa->drawMap();
+        }
+        else {
+            mapa->drawFogOfWar();
+        }
+        std::cin >> a;
+
+        mapa->movePlayer(a);
+
+    }
+    std::cout<<std::endl;
+    mapa->drawMap();
+    std::cin>>a;
+    return 0;
+
+}
